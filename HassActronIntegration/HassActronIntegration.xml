@@ -17,7 +17,7 @@ The add-on requires you to use the Mosquitto MQTT broker on your Home Assistant 
   <Category>HomeAutomation:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://actronair.com.au/wp-content/uploads/2020/10/ActronAir_logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/kclif9/Unraid_Templates/main/images/hassactronintegration-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
